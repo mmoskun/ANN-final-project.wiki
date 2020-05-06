@@ -25,7 +25,7 @@ and the results can be found here:
 https://github.com/mmoskun/ANN-final-project/blob/master/results
 
 **Further work**
-In addition to gathering more data and making a more accurate and comprehensive network for classifying happy and sad songs, another step would be to expand the model to classify more nuanced emotions, like melancholy, hopeful, or excited. This network could also be a jumping off point for creating a network that generates chord progressions for different emotions, rather than just predicting emotions based on existing patterns. 
+In addition to gathering more data and making a more accurate and comprehensive network for classifying happy and sad songs, another step would be to expand the model to classify more nuanced emotions, like melancholy, hope, or excitement. This network could also be a jumping off point for creating a network that generates chord progressions for different emotions, rather than just predicting emotions based on existing patterns. 
 
 **References**  
 Code inspired by: https://www.youtube.com/watch?v=UnclHXZszpw
