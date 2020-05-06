@@ -1,5 +1,3 @@
-# Classifying the emotional impact of songs with chords
-
 **Inspiration**
 My friends always joke that they never see me without my headphones on, and they might be right – I’m almost always listening to music. I love how no matter how I’m feeling, there is always a song that matches that emotion. Thinking about this made me wonder about how music conveys emotion. Lyrics are definitely part of the equation, but sometimes I spend months listening to a song that feels really happy, only to listen to the lyrics more closely and realize that they are actually really depressing. I decided that looking at which chords are used in certain songs and the order in which they are played could give an interesting look into where the emotional impact of a song comes from. 
 
