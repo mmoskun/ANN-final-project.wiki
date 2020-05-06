@@ -12,7 +12,13 @@ Music is sequential, and I wanted to examine whether the order that the chords m
 **The network**
 The network is an LSTM with a single layer, with a 15-dimensional output space (the number of different chords used in the training data), using sigmoid activation. When I experimented with adding more layers, the accuracy of the model went down, so I decided to keep it simple. The network performed relatively well on the training data and test songs. Since I was recording the data by hand and was limited to the songs with the 15 chords I chose, I trained the model with only a few songs. When I attempted to expand the training set (adding about 20 new songs and 7 new chords), the performance of the network got a lot worse. I decided to stick with just a few songs and a few chords. It seems like every time a new chord is added, a lot more data is needed to achieve any kind of accuracy. Additionally, when I added more data and certain chords were common in both happy and sad songs, it seems like songs became more difficult to classify, because just the existence of a certain chord in a particular song did not indicate whether it was happy or sad. If I wanted to make my network more accurate, and add more chords, I would definitely need to acquire a much larger source of data to train it with.
 
+![image](https://user-images.githubusercontent.com/64866168/81211219-0d11d300-8fa1-11ea-9a7e-6d1b04875a5f.png)
+
+The code for my network can be found here:
 https://github.com/mmoskun/ANN-final-project/blob/master/finalproject_code.ipynb
+
+and the results can be found here:
+https://github.com/mmoskun/ANN-final-project/blob/master/results
 
 **Further work**
 In addition to gathering more data and making a more accurate and comprehensive network for classifying happy and sad songs, another step would be to expand the model to classify more nuanced emotions, like melancholy, hopeful, or excited. This network could also be a jumping off point for creating a network that generates chord progressions for different emotions, rather than just predicting emotions based on existing patterns. 
